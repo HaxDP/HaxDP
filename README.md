@@ -13,18 +13,18 @@
 
 ---
 
-### 🧠 About
+### About
 
 I build backend and tooling projects in C++, with a focus on clean architecture, testing, and CI/CD. My current interest is combining traditional backend engineering with local LLMs — things like automated review pipelines and long-term memory systems for locally hosted models.
 
-- 🔭 Currently working on **Evie** - PC assistant that can manage our PC and help to do all the work
-- 🎓 Diploma project: **MemorySystem** - a persistent memory library for local LLMs
-- 🌱 Learning: Open to learn new staff
-- 🏆 Participant, NASA Space Apps Challenge 2024
+- Currently working on **Evie** - PC assistant that can manage our PC and help to do all the work
+- Diploma project: **MemorySystem** - a persistent memory library for local LLMs
+- Learning: Open to learn new staff
+- Participant, NASA Space Apps Challenge 2024
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages:** ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
@@ -40,17 +40,7 @@ I build backend and tooling projects in C++, with a focus on clean architecture,
 
 ---
 
-### 📌 Featured Projects
-
-| Project | Description |
-|---|---|
-| [**AIChecker**](https://github.com/HaxDP/AIChecker) | Automated assignment review system — signs in via Google OAuth, pulls submissions from Google Classroom API, clones linked repos, and reviews code with a local LLM. Grades + feedback are emailed to students. Built with CMake, GoogleTest, lcov, GitHub Actions CI/CD. |
-| [**MemorySystem**](https://github.com/HaxDP/MemorySystem) | A reusable C++ library giving local LLMs persistent memory across sessions, using sqlite-vec for vector storage, a cpp-httplib REST layer, and an Ollama/Gemma sidecar for fact extraction. |
-| **Evie** | PC assistant that can manage our PC and help to do all the work that using LLM, and many free libraries |
-
----
-
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=HaxDP&theme=dark&hide_border=true" />
