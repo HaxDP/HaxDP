@@ -53,10 +53,5 @@ I build backend and tooling projects in C++, with a focus on clean architecture,
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HaxDP&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaxDP&layout=compact&theme=dark&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=HaxDP&theme=dark&hide_border=true" />
 </p>
