@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" width="60%" alt="Profile Banner">
+  <img src="./banner.gif" width="100%" alt="Profile Banner">
 </div>
 
 <div align="center">
