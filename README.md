@@ -12,8 +12,6 @@
     Writing C++ as my primary language for 5+ years · Open to full-time / part-time, on-site or remote
   </p>
   <p align="center">
-    <a href="https://github.com/HaxDP" target="_blank" rel="noopener noreferrer"><img height="25" src="https://raw.githubusercontent.com/CLorant/readme-social-icons/refs/heads/main/large/colored/github.svg"></a>
-    &nbsp;
     <a href="https://linkedin.com/in/denys-stoliar-857679347" target="_blank" rel="noopener noreferrer"><img height="25" src="https://raw.githubusercontent.com/CLorant/readme-social-icons/refs/heads/main/large/colored/linkedin.svg"></a>
     &nbsp;
     <a href="https://t.me/CEOKostylCorporation" target="_blank" rel="noopener noreferrer"><img height="25" src="https://raw.githubusercontent.com/CLorant/readme-social-icons/refs/heads/main/large/colored/telegram.svg"></a>
